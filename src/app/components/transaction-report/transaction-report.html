@@ -1,0 +1,34 @@
+<section class="transaction-card">
+  <h2>Transaction Report</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Date</th>
+          <th>Amount</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (transaction of transactions; track transaction.name) {
+          <tr>
+            <td>
+              <div class="person">
+                <span class="avatar" [class]="transaction.tone">{{ transaction.initials }}</span>
+                <span>{{ transaction.name }}</span>
+              </div>
+            </td>
+            <td>{{ transaction.date }}</td>
+            <td>{{ transaction.amount }}</td>
+            <td>
+              <span class="status" [class.complete]="transaction.status === 'Complete'" [class.progress]="transaction.status === 'In Progress'">
+                {{ transaction.status }}
+              </span>
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</section>
