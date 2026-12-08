@@ -17,7 +17,7 @@
 .sidebar {
   width: var(--sidebar-width);
   height: 100dvh;
-  background: #f8f8fb;
+  background: #F2EEFF;
   border-right: 1px solid #e9e8ef;
   display: flex;
   flex-direction: column;
@@ -76,7 +76,7 @@
   width: 100%;
   border: 0;
   border-radius: 7px;
-  background: transparent;
+  background: #F1F3F4;
   color: #777b8b;
   display: flex;
   align-items: center;
@@ -87,7 +87,7 @@
   transition: background 160ms ease, color 160ms ease;
 }
 .nav-item i { width: 18px; text-align: center; color: #8b96b0; font-size: 16px; }
-.nav-item.active { background: #eceafd; color: #6956d9; font-weight: 700; }
+.nav-item.active { background: #FFFFFF; color: #6956d9; font-weight: 700; }
 .nav-item.active i { color: #6956d9; }
 .nav-item:hover { background: #f0eff8; color: #6956d9; }
 .nav-divider { height: 1px; background: #dfe1e8; margin: 20px 0 16px; }

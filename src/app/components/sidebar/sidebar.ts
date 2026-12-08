@@ -1,7 +1,9 @@
 import { Component, input, output } from '@angular/core';
+import { NgOptimizedImage } from '@angular/common';
 
 @Component({
   selector: 'app-sidebar',
+  imports: [NgOptimizedImage],
   templateUrl: './sidebar.html',
   styleUrl: './sidebar.scss',
 })
