@@ -1,56 +1,58 @@
 <button class="sidebar-backdrop" type="button" aria-label="Close navigation" [class.visible]="mobileOpen()"
   (click)="mobileClose.emit()"></button>
 
-<aside class="sidebar" [class.collapsed]="collapsed()" [class.mobile-open]="mobileOpen()"
-  aria-label="Primary navigation">
-  <div class="sidebar-top">
-    <div class="brand">
-      <img ngSrc="/Vector.png" width="38" height="38" alt="Logoipsum" />
+<aside class="sidebar d-flex flex-column pt-4 px-3 pb-3" [class.collapsed]="collapsed()"
+  [class.mobile-open]="mobileOpen()" aria-label="Primary navigation">
+  <div class="sidebar-top d-flex align-items-start">
+    <div class="brand d-flex align-items-center gap-2">
+      <img class="brand-mark rounded-circle flex-shrink-0" ngSrc="/Vector.png" width="38" height="38" alt="Logoipsum" />
       @if (!collapsed()) {
       <span class="brand-name">Logoipsum</span>
       }
     </div>
-    <button class="collapse-button d-none d-lg-flex" type="button"
+    <button class="collapse-button d-none d-lg-flex align-items-center justify-content-center" type="button"
       [attr.aria-label]="collapsed() ? 'Expand sidebar' : 'Collapse sidebar'" (click)="collapsedChange.emit()">
       <i [class]="collapsed() ? 'pi pi-angle-right' : 'pi pi-angle-left'"></i>
     </button>
   </div>
 
-  <nav class="navigation">
+  <nav class="navigation d-flex flex-column gap-2 mt-3">
     @for (item of primaryItems; track item.label) {
-    <button type="button" class="nav-item" [class.active]="item.active"
-      [attr.aria-current]="item.active ? 'page' : null">
+    <button type="button" class="nav-item d-flex align-items-center gap-3 px-3 text-start w-100"
+      [class.active]="item.active" [attr.aria-current]="item.active ? 'page' : null">
       <i [class]="item.icon"></i>
       @if (!collapsed()) { <span>{{ item.label }}</span> }
     </button>
     }
 
-    <div class="nav-divider"></div>
+    <div class="nav-divider my-3"></div>
 
     @for (item of secondaryItems; track item.label) {
-    <button type="button" class="nav-item">
+    <button type="button" class="nav-item d-flex align-items-center gap-3 px-3 text-start w-100">
       <i [class]="item.icon"></i>
       @if (!collapsed()) { <span>{{ item.label }}</span> }
     </button>
     }
 
-    <button type="button" class="nav-item" (click)="darkModeChange.emit()" [attr.aria-pressed]="darkMode()">
+    <button type="button" class="nav-item d-flex align-items-center gap-3 px-3 text-start w-100"
+      (click)="darkModeChange.emit()" [attr.aria-pressed]="darkMode()">
       <i class="pi pi-moon"></i>
       @if (!collapsed()) {
       <span>Dark Mode</span>
-      <span class="toggle" [class.on]="darkMode()"><span></span></span>
+      <span class="toggle ms-auto" [class.on]="darkMode()"><span class="d-block"></span></span>
       }
     </button>
   </nav>
 
-  <div class="profile">
-    <div class="profile-avatar"><i class="pi pi-image"></i></div>
+  <div class="profile d-flex align-items-center gap-2 mt-auto">
+    <div class="profile-avatar d-flex align-items-center justify-content-center rounded-circle flex-shrink-0"><i
+        class="pi pi-image"></i></div>
     @if (!collapsed()) {
-    <div class="profile-text">
+    <div class="profile-text d-flex flex-column">
       <strong>Ismail bin mail</strong>
       <span>UI Designer</span>
     </div>
-    <i class="pi pi-angle-down profile-chevron"></i>
+    <i class="pi pi-angle-down profile-chevron ms-auto"></i>
     }
   </div>
 </aside>
