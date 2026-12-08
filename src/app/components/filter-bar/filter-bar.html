@@ -1,0 +1,23 @@
+<section class="filter-bar row g-2 align-items-center" aria-label="Dashboard filters">
+  <div class="col-12 col-md-6 col-xl-3">
+    <div class="date-field">
+      <span>From:</span>
+      <p-datepicker [(ngModel)]="fromDate" dateFormat="dd/mm/yy" [showIcon]="true" inputId="from-date"></p-datepicker>
+    </div>
+  </div>
+  <div class="col-12 col-md-6 col-xl-3">
+    <div class="date-field">
+      <span>To:</span>
+      <p-datepicker [(ngModel)]="toDate" dateFormat="dd/mm/yy" [showIcon]="true" inputId="to-date"></p-datepicker>
+    </div>
+  </div>
+  <div class="col-12 col-sm-6 col-xl-2">
+    <p-select [(ngModel)]="category" [options]="categories" optionLabel="label" optionValue="value" placeholder="Select Category" appendTo="body"></p-select>
+  </div>
+  <div class="col-12 col-sm-6 col-xl-2">
+    <p-select [(ngModel)]="service" [options]="services" optionLabel="label" optionValue="value" placeholder="Select Service" appendTo="body"></p-select>
+  </div>
+  <div class="col-12 col-xl-2 d-grid">
+    <button class="search-button" type="button" (click)="searchApplied.emit()">Search</button>
+  </div>
+</section>

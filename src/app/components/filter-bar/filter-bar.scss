@@ -1,0 +1,26 @@
+.filter-bar { margin: 18px 0 20px; }
+.date-field {
+  height: 48px;
+  border: 1px solid #ececf1;
+  border-radius: 7px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 8px 0 14px;
+  color: #777b89;
+  font-size: 14px;
+  gap: 8px;
+}
+
+.date-field p-datepicker { flex: 1; min-width: 0; }
+.search-button {
+  height: 48px;
+  border: 0;
+  border-radius: 6px;
+  background: #6956d9;
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 5px 12px rgb(105 86 217 / 14%);
+  transition: background 160ms ease, transform 160ms ease;
+}
+.search-button:hover { background: #5948c7; transform: translateY(-1px); }
