@@ -41,13 +41,29 @@ button { cursor: pointer; }
   background: transparent;
   color: #555866;
 }
-.p-select {
+p-datepicker .p-datepicker-calendar-container {
+  border: 1px solid #ececf1;
+  border-radius: 7px;
+  background: #fff;
+  padding: 10px;
+  margin-top: 4px;
+}
+.filter-bar .p-select {
   border: 1px solid #ececf1;
   border-radius: 7px;
   background: #fff;
   color: #9da1ae;
   box-shadow: none;
+  padding: 8px 8px 0 14px;
 }
+.p-select-list-container {
+  border: 1px solid #ececf1;
+  border-radius: 7px;
+  background: #fff;
+  box-shadow: none;
+  padding: 10px;
+}
+
 .p-select-label { padding: 13px 14px; }
 
 .apexcharts-text { font-family: Inter, sans-serif; }
