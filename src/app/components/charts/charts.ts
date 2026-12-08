@@ -1,5 +1,19 @@
 import { Component } from '@angular/core';
-import { ChartComponent, ApexAxisChartSeries, ApexChart, ApexXAxis, ApexYAxis, ApexGrid, ApexPlotOptions, ApexLegend, ApexStroke, ApexDataLabels, ApexNonAxisChartSeries, ApexFill, ApexResponsive } from 'ng-apexcharts';
+import {
+  ChartComponent,
+  ApexAxisChartSeries,
+  ApexChart,
+  ApexXAxis,
+  ApexYAxis,
+  ApexGrid,
+  ApexPlotOptions,
+  ApexLegend,
+  ApexStroke,
+  ApexDataLabels,
+  ApexNonAxisChartSeries,
+  ApexFill,
+  ApexResponsive,
+} from 'ng-apexcharts';
 
 @Component({
   selector: 'app-charts',
@@ -44,7 +58,7 @@ export class ChartsComponent {
   readonly barLegend: ApexLegend = { show: false };
   readonly barDataLabels: ApexDataLabels = { enabled: false };
   readonly barStroke: ApexStroke = { width: 0 };
-  readonly barColors = ['#6956d9', '#ded9fb'];
+  readonly barColors = ['#6D4EED', '#ded9fb'];
 
   readonly donutSeries: ApexNonAxisChartSeries = [36, 24, 22, 18];
   readonly donutChart: ApexChart = {
@@ -62,10 +76,12 @@ export class ChartsComponent {
   };
   readonly donutDataLabels: ApexDataLabels = { enabled: false };
   readonly donutLegend: ApexLegend = { show: false };
-  readonly donutFill: ApexFill = { colors: ['#6956d9', '#b5a7ee', '#ded9fb', '#f1f1f4'] };
+  readonly donutFill: ApexFill = { colors: ['#6D4EED', '#CABEFC', '#E7E1FF', '#f1f1f4'] };
   readonly donutStroke: ApexStroke = { width: 5, colors: ['#ffffff'] };
-  readonly donutResponsive: ApexResponsive[] = [{
-    breakpoint: 576,
-    options: { chart: { height: 230 } },
-  }];
+  readonly donutResponsive: ApexResponsive[] = [
+    {
+      breakpoint: 576,
+      options: { chart: { height: 230 } },
+    },
+  ];
 }
