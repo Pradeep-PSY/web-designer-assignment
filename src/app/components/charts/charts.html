@@ -1,0 +1,50 @@
+<section class="charts-grid row g-3">
+  <div class="col-12 col-xl-8">
+    <article class="chart-card analytics-card">
+      <div class="card-heading">
+        <h2>Analytics</h2>
+        <div class="chart-legend" aria-label="Chart legend">
+          <span><i class="dot income"></i>Income</span>
+          <span><i class="dot outcome"></i>Outcome</span>
+        </div>
+      </div>
+      <div class="bar-chart-wrap">
+        <apx-chart
+          [series]="barSeries"
+          [chart]="barChart"
+          [xaxis]="barXAxis"
+          [yaxis]="barYAxis"
+          [grid]="barGrid"
+          [plotOptions]="barPlotOptions"
+          [legend]="barLegend"
+          [dataLabels]="barDataLabels"
+          [stroke]="barStroke"
+          [colors]="barColors">
+        </apx-chart>
+      </div>
+    </article>
+  </div>
+  <div class="col-12 col-xl-4">
+    <article class="chart-card revenue-card">
+      <h2>Revenue by Category</h2>
+      <div class="donut-chart-wrap">
+        <apx-chart
+          [series]="donutSeries"
+          [chart]="donutChart"
+          [plotOptions]="donutPlotOptions"
+          [dataLabels]="donutDataLabels"
+          [legend]="donutLegend"
+          [fill]="donutFill"
+          [stroke]="donutStroke"
+          [responsive]="donutResponsive">
+        </apx-chart>
+      </div>
+      <div class="donut-legend">
+        <span><i class="dot service1"></i>Service 1</span>
+        <span><i class="dot service2"></i>Service 2</span>
+        <span><i class="dot service3"></i>Service 3</span>
+        <span><i class="dot service4"></i>Service 4</span>
+      </div>
+    </article>
+  </div>
+</section>
