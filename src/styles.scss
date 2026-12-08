@@ -1,1 +1,53 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'primeicons/primeicons.css';
+
+:root {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #303140;
+  background: #fff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+button, input { font: inherit; }
+button { cursor: pointer; }
+
+.p-datepicker,
+.p-select {
+  width: 100%;
+  height: 46px;
+  border: 0;
+  background: transparent;
+  font-size: 13px;
+}
+.p-datepicker-input {
+  height: 46px;
+  border: 0;
+  background: transparent;
+  font-size: 13px;
+  color: #777b89;
+  box-shadow: none;
+}
+.p-datepicker-dropdown {
+  height: 46px;
+  width: 38px;
+  border: 0;
+  background: transparent;
+  color: #555866;
+}
+.p-select {
+  border: 1px solid #ececf1;
+  border-radius: 7px;
+  background: #fff;
+  color: #9da1ae;
+  box-shadow: none;
+}
+.p-select-label { padding: 13px 14px; }
+
+.apexcharts-text { font-family: Inter, sans-serif; }
