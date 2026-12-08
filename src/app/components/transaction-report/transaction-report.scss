@@ -1,17 +1,11 @@
 .transaction-card {
   min-height: 250px;
-  background: #fff;
-  border: 1px solid #dfe0e5;
-  border-radius: 13px;
-  box-shadow: 0 2px 8px rgb(42 38 73 / 3%);
-  padding: 22px 22px 12px;
-  margin-top: 18px;
-  overflow: hidden;
+  border-color: #dfe0e5;
 }
-.transaction-card h2 { margin: 0 0 12px; font-size: 18px; font-weight: 700; color: #303140; }
-.table-wrap { overflow-x: auto; }
-table { width: 100%; border-collapse: collapse; min-width: 620px; }
-th {
+
+.transaction-card h2 { color: #303140; }
+.report-table { min-width: 620px; }
+.report-table th {
   height: 35px;
   color: #9c9fab;
   font-size: 10px;
@@ -19,24 +13,21 @@ th {
   text-align: left;
   border-bottom: 1px solid #ececf1;
 }
-th:nth-child(1), td:nth-child(1) { width: 38%; }
-th:nth-child(2), td:nth-child(2) { width: 29%; }
-th:nth-child(3), td:nth-child(3) { width: 19%; }
-th:nth-child(4), td:nth-child(4) { width: 14%; }
-td {
+.report-table th:nth-child(1), .report-table td:nth-child(1) { width: 38%; }
+.report-table th:nth-child(2), .report-table td:nth-child(2) { width: 29%; }
+.report-table th:nth-child(3), .report-table td:nth-child(3) { width: 19%; }
+.report-table th:nth-child(4), .report-table td:nth-child(4) { width: 14%; }
+.report-table td {
   height: 49px;
   color: #4d5060;
   font-size: 13px;
   border-bottom: 1px solid #f0f0f3;
 }
-tbody tr:last-child td { border-bottom: 0; }
-.person { display: flex; align-items: center; gap: 10px; color: #454755; font-weight: 600; }
+.report-table tbody tr:last-child td { border-bottom: 0; }
+.person { color: #454755; }
 .avatar {
   width: 27px;
   height: 27px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
   color: #fff;
   font-size: 8px;
   font-weight: 700;
@@ -48,12 +39,8 @@ tbody tr:last-child td { border-bottom: 0; }
 .tone-blue { background: #89a8c8; }
 .tone-orange { background: #c99567; }
 .status {
-  display: inline-flex;
-  justify-content: center;
   min-width: 76px;
-  border-radius: 20px;
-  padding: 0px 9px;
   font-size: 11px;
 }
-.status.progress { background: #f4f2ff; color: #a49ae0; }
+.status.in-progress { background: #f4f2ff; color: #a49ae0; }
 .status.complete { background: #eaf9f1; color: #55bd86; }

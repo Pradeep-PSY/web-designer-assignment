@@ -1,7 +1,7 @@
-<section class="transaction-card">
-  <h2>Transaction Report</h2>
-  <div class="table-wrap">
-    <table>
+<section class="transaction-card bg-white border rounded-3 shadow-sm p-3 pb-2 p-lg-4 pb-lg-2 mt-3 overflow-hidden">
+  <h2 class="fs-5 fw-bold mb-3">Transaction Report</h2>
+  <div class="table-responsive">
+    <table class="table align-middle mb-0 report-table">
       <thead>
         <tr>
           <th>Name</th>
@@ -14,15 +14,15 @@
         @for (transaction of transactions; track transaction.name) {
           <tr>
             <td>
-              <div class="person">
-                <span class="avatar" [class]="transaction.tone">{{ transaction.initials }}</span>
+              <div class="d-flex align-items-center gap-2 fw-semibold person">
+                <span class="avatar d-inline-flex align-items-center justify-content-center rounded-circle flex-shrink-0" [class]="transaction.tone">{{ transaction.initials }}</span>
                 <span>{{ transaction.name }}</span>
               </div>
             </td>
             <td>{{ transaction.date }}</td>
             <td>{{ transaction.amount }}</td>
             <td>
-              <span class="status" [class.complete]="transaction.status === 'Complete'" [class.progress]="transaction.status === 'In Progress'">
+              <span class="status d-inline-flex justify-content-center rounded-pill px-2" [class.complete]="transaction.status === 'Complete'" [class.in-progress]="transaction.status === 'In Progress'">
                 {{ transaction.status }}
               </span>
             </td>
